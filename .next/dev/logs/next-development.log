@@ -1,0 +1,75 @@
+[00:00:01.705] Server  LOG     It looks like you're trying to use TypeScript but do not have the required package(s) installed.
+Installing dependencies
+
+If you are not trying to use TypeScript, please remove the tsconfig.json file from your package root (and any TypeScript files in your app and pages directories).
+
+[00:00:01.733] Server  LOG     
+[00:00:01.733] Server  LOG     Installing devDependencies (pnpm):
+[00:00:01.733] Server  LOG     - typescript
+[00:00:01.733] Server  LOG     - @types/react
+[00:00:01.733] Server  LOG     - @types/node
+[00:00:01.733] Server  LOG     
+[00:00:05.197] Server  LOG     
+[00:00:05.201] Server  LOG     
+[00:00:05.201] Server  LOG        We detected TypeScript in your project and created a tsconfig.json file for you.
+[00:00:05.213] Server  WARN     ⚠ The "middleware" file convention is deprecated. Please use "proxy" instead. Learn more: https://nextjs.org/docs/messages/middleware-to-proxy
+[00:00:05.389] Server  LOG      ✓ Ready in 5.1s
+[00:00:17.466] Server  ERROR    ⨯ ./app/page.tsx:28:15
+Parsing ecmascript source code failed
+  26 |             {isAuth ? (
+  27 |               // TODO: Add file upload component
+> 28 |             ) : (
+     |               ^
+  29 |               <Link href="/auth/sign-in">
+  30 |                 <Button>
+  31 |                   <LogIn className="w-4 h-4 mr-2" />
+
+Expected '</', got ':'
+
+
+[00:00:20.585] Browser ERROR   uncaughtError: Error: ./app/page.tsx:28:15
+Parsing ecmascript source code failed
+  26 |             {isAuth ? (
+  27 |               // TODO: Add file upload component
+> 28 |             ) : (
+     |               ^
+  29 |               <Link href="/auth/sign-in">
+  30 |                 <Button>
+  31 |                   <LogIn className="w-4 h-4 mr-2" />
+
+Expected '</', got ':'
+
+
+[00:00:20.846] Browser ERROR   ./app/page.tsx:28:15
+Parsing ecmascript source code failed
+  26 |             {isAuth ? (
+  27 |               // TODO: Add file upload component
+> 28 |             ) : (
+     |               ^
+  29 |               <Link href="/auth/sign-in">
+  30 |                 <Button>
+  31 |                   <LogIn className="w-4 h-4 mr-2" />
+
+Expected '</', got ':'
+[00:00:20.846] Browser ERROR   ./app/page.tsx:28:15
+Parsing ecmascript source code failed
+  26 |             {isAuth ? (
+  27 |               // TODO: Add file upload component
+> 28 |             ) : (
+     |               ^
+  29 |               <Link href="/auth/sign-in">
+  30 |                 <Button>
+  31 |                   <LogIn className="w-4 h-4 mr-2" />
+
+Expected '</', got ':'
+[00:00:20.997] Browser ERROR   ./app/page.tsx:28:15
+Parsing ecmascript source code failed
+  26 |             {isAuth ? (
+  27 |               // TODO: Add file upload component
+> 28 |             ) : (
+     |               ^
+  29 |               <Link href="/auth/sign-in">
+  30 |                 <Button>
+  31 |                   <LogIn className="w-4 h-4 mr-2" />
+
+Expected '</', got ':'
